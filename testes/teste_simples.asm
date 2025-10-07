@@ -1,0 +1,3 @@
+LOAD    DATA
+STOP
+DATA:   CONST   42
