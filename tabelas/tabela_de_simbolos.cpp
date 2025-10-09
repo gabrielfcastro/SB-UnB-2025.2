@@ -22,25 +22,18 @@ void registrarUsoDeSimbolo(const std::string& simbolo, unsigned int endereco_do_
 
 bool definirSimbolo(const std::string& simbolo, unsigned int endereco_de_definicao) {
     auto it = tabela_de_simbolos.find(simbolo);
-
     if (it != tabela_de_simbolos.end()) {
         if (it->second.definido) {
+            std::cerr << "ERRO SEMANTICO: Simbolo '" << simbolo << "' declarado duas vezes." << std::endl;
             return false;
         }
         it->second.valor = endereco_de_definicao;
         it->second.definido = true;
-        for (unsigned int endereco_pendente : it->second.pendencias) {
-            if (endereco_pendente < codigo_final.size()) {
-                codigo_final[endereco_pendente] = endereco_de_definicao;
-            }
-        }
-        it->second.pendencias.clear();
     }
     else {
         TabelaDeSimbolos novo_simbolo;
         novo_simbolo.definido = true;
         novo_simbolo.valor = endereco_de_definicao;
-
         tabela_de_simbolos[simbolo] = novo_simbolo;
     }
     return true;

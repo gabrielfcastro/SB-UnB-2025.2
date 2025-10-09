@@ -1,9 +1,9 @@
 #ifndef TABELA_DE_SIMBOLOS_HPP_INCLUDED
 #define TABELA_DE_SIMBOLOS_HPP_INCLUDED
 
-#include <unordered_map>
 #include <string>
 #include <vector>
+#include <unordered_map>
 
 struct TabelaDeSimbolos
 {

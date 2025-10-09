@@ -1,6 +1,6 @@
-#include "tabela_de_ops.hpp"
-#include <algorithm>
 #include <cctype>
+#include <algorithm>
+#include "tabela_de_ops.hpp"
 
 std::unordered_map<std::string, Opcodes> tabela_de_operacoes;
 
@@ -21,6 +21,7 @@ void inicializarTabelaDeOperacoes(){
     tabela_de_operacoes["OUTPUT"]   = {13,2};
 
     tabela_de_operacoes["STOP"]     = {14,1};
+
     tabela_de_operacoes["SPACE"]    = {15,1};
     tabela_de_operacoes["CONST"]    = {16,1};
 }

@@ -9,8 +9,9 @@
                 "-g",
                 "-std=c++17",
                 "main.cpp",
-                "tabela_de_ops.cpp",
-                "tabela_de_simbolos.cpp",
+                "src/montador.cpp",
+                "tabelas/tabela_de_ops.cpp",
+                "tabelas/tabela_de_simbolos.cpp",
                 "-o",
                 "compilador"
             ],

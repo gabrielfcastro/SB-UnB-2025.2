@@ -1,0 +1,16 @@
+          LOAD      DATA1
+
+	JMP       FIM
+
+
+ROTULO_SOZINHO:
+	ADD       DATA1
+
+FIM:
+    STORE     RESULTADO
+	STOP
+
+DATA1:
+	CONST      10
+RESULTADO:
+	SPACE
